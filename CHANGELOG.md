@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.3
+
+- README rewritten: icon, badges, install, rules table, privacy section.
+
 ## 0.0.2
 
 - First public release: English README and settings, icon, link to the GitHub repository.

@@ -2,7 +2,7 @@
   "name": "shift-reveal",
   "displayName": "Shift Reveal",
   "description": "Shift + click a file link: the file is revealed in File Explorer and the VS Code tab is closed. Any file type.",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "publisher": "mucahitimre",
   "author": {
     "name": "Mücahit İmre"
