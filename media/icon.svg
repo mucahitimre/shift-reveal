@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#232B3B"/>
+      <stop offset="1" stop-color="#0C0F16"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#bg)"/>
+  <!-- folder -->
+  <path d="M16 38 Q16 30 24 30 H48 L56 38 H100 Q108 38 108 46 V86 Q108 94 100 94 H24 Q16 94 16 86 Z"
+        fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M16 50 H108" stroke="#FFFFFF" stroke-width="6"/>
+  <!-- shift badge -->
+  <circle cx="98" cy="98" r="25" fill="#0C0F16"/>
+  <circle cx="98" cy="98" r="20" fill="#3B9EFF"/>
+  <path d="M98 83 L111 97 H104 V110 H92 V97 H85 Z" fill="#0C0F16" stroke="#0C0F16" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

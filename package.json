@@ -1,0 +1,76 @@
+{
+  "name": "shift-reveal",
+  "displayName": "Shift Reveal",
+  "description": "Shift + click a file link: the file is revealed in File Explorer and the VS Code tab is closed. Any file type.",
+  "version": "0.0.2",
+  "publisher": "mucahitimre",
+  "author": {
+    "name": "Mücahit İmre"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "os": [
+    "win32"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "shiftReveal.toggle",
+        "title": "Toggle",
+        "category": "Shift Reveal"
+      }
+    ],
+    "configuration": {
+      "title": "Shift Reveal",
+      "properties": {
+        "shiftReveal.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Shift + click on a file link reveals the file in File Explorer and closes the new tab."
+        },
+        "shiftReveal.windowMs": {
+          "type": "number",
+          "default": 1500,
+          "description": "How long after a Shift + click a newly opened tab still belongs to that click (ms)."
+        }
+      }
+    }
+  },
+  "keywords": [
+    "reveal",
+    "file explorer",
+    "shift click",
+    "claude code"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": {
+      "supported": "limited",
+      "description": "Only file: URIs are handled."
+    }
+  },
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#0C0F16",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mucahitimre/shift-reveal.git"
+  },
+  "homepage": "https://github.com/mucahitimre/shift-reveal#readme",
+  "bugs": {
+    "url": "https://github.com/mucahitimre/shift-reveal/issues"
+  }
+}
